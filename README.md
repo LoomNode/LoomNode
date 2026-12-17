@@ -2,7 +2,7 @@
 
 # LoomNode
 
-I run [LoomNode](https://loomnode.cloud), game server hosting paid in sats over Lightning, billed weekly.
+I run [LoomNode](https://loomnode.cloud), game server hosting paid in sats over Lightning.
 
 - **Game panel:** [pelican-panel](https://github.com/LoomNode/pelican-panel), my fork of Pelican with mod browsers for Minecraft and Don't Starve Together. It's the code running at panel.loomnode.cloud.
 - **Tools:** [calix-pf](https://github.com/LoomNode/calix-pf), port forwards on a Calix GigaSpire router from the command line.
