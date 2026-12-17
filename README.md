@@ -1,3 +1,5 @@
+<img src="assets/loomnode-logo.svg" width="120" alt="LoomNode logo">
+
 # LoomNode
 
 I run [LoomNode](https://loomnode.cloud), game server hosting paid in sats over Lightning, billed weekly.
